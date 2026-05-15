@@ -59,6 +59,104 @@
                 </div>
             </div>
         </section>
+        <div class="celular perfil-padrao">
+        <div class="android-status">
+            <span class="status-time">12:48</span>
+            <div class="camera-frontal"></div>
+            <div class="status-icons" aria-label="Status do Android">
+                <span class="signal-bars"><i></i><i></i><i></i><i></i></span>
+                <span class="wifi-icon"></span>
+                <span class="battery-icon"><span></span></span>
+            </div>
+        </div>
+        <div class="tela-camera">
+            <div class="hud-cima">
+                <button class="btn-icone" id="btnFlash">
+                    <img src="./src/assets/flashBranco.png" class="icone-hud" id="imgFlash" alt="Flash">
+                </button>
+                <div class="hud-centro-cima">
+                    <img src="./src/assets/relogio.png" class="icone-hud" alt="Timer">
+                    <span class="live-time" id="liveTime">00:00</span>
+                </div>
+                <button class="btn-icone" id="btnConfig">
+                    <img src="./src/assets/configuracoes.png" class="icone-hud" id="imgConfig" alt="Config">
+                </button>
+            </div>
+            <div class="viewfinder" id="viewfinder">
+                <img src="./src/assets/fotoNatureza.webp" class="foto-preview" id="fotoPreview" alt="Preview">
+                <div class="grid-foco" id="gridFoco">
+                    <div class="grid-linha grid-h1"></div>
+                    <div class="grid-linha grid-h2"></div>
+                    <div class="grid-linha grid-v1"></div>
+                    <div class="grid-linha grid-v2"></div>
+                </div>
+                <div class="foco-box" id="focoBox"></div>
+                <div class="ratio-badge">3:4</div>
+                <div class="exposure-sun" aria-hidden="true"></div>
+                <div class="zoom-hud" id="zoomHud">1x</div>
+                <div class="flash-overlay" id="flashOverlay"></div>
+                <div class="rec-badge" id="recBadge"><span class="rec-dot"></span> REC</div>
+                <div class="countdown" id="countdown"></div>
+            </div>
+            <div class="hud-baixo">
+                <div class="modos" id="modos">
+                    <button class="modo-btn" data-modo="retrato">Retrato</button>
+                    <button class="modo-btn" data-modo="video">Video</button>
+                    <button class="modo-btn ativo" data-modo="foto">Foto</button>
+                    <button class="modo-btn" data-modo="noite">Noite</button>
+                    <button class="modo-btn" data-modo="mais">Mais</button>
+                </div>
+                <div class="zoom-bar">
+                    <button class="zoom-btn" data-zoom="0.5">0.5x</button>
+                    <button class="zoom-btn ativo" data-zoom="1">1x</button>
+                    <button class="zoom-btn" data-zoom="2">2x</button>
+                    <button class="zoom-btn" data-zoom="3">3x</button>
+                </div>
+                <div class="perfis-panel" aria-label="Perfis fotograficos">
+                    <div class="perfis-titulo"><span></span>Perfis<span></span></div>
+                    <div class="perfis-lista">
+                        <button class="perfil-btn ativo" data-profile="perfil-padrao">
+                            <img src="./src/assets/FotoNaturezaQuadrada.webp" alt="Perfil Padrao">
+                            <span>Padrao</span>
+                        </button>
+                        <button class="perfil-btn" data-profile="perfil-vibrante">
+                            <img src="./src/assets/FotoNaturezaQuadrada.webp" alt="Perfil Vibrante">
+                            <span>Vibrante</span>
+                        </button>
+                        <button class="perfil-btn" data-profile="perfil-natural">
+                            <img src="./src/assets/FotoNaturezaQuadrada.webp" alt="Perfil Natural">
+                            <span>Natural</span>
+                        </button>
+                        <button class="perfil-btn" data-profile="perfil-ceu">
+                            <img src="./src/assets/FotoNaturezaQuadrada.webp" alt="Perfil Ceu Azul">
+                            <span>Ceu Azul</span>
+                        </button>
+                        <button class="perfil-btn" data-profile="perfil-pb">
+                            <img src="./src/assets/FotoNaturezaQuadrada.webp" alt="Perfil Preto e Branco">
+                            <span>P&B</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="controles-principais">
+                    <button class="btn-miniatura" id="btnMiniatura">
+                        <img src="./src/assets/FotoNaturezaQuadrada.webp" class="miniatura-img" id="miniaturaImg" alt="Última foto">
+                    </button>
+                    <button class="btn-captura" id="btnCaptura">
+                        <div class="captura-anel-ext"></div>
+                        <div class="captura-anel-int"></div>
+                    </button>
+                    <button class="btn-girar" id="btnGirar">
+                        <img src="./src/assets/VirarCamera.webp" class="girar-img" alt="Girar">
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="android-nav">
+            <button class="nav-voltar" aria-label="Voltar"></button>
+            <button class="nav-home" aria-label="Inicio"></button>
+            <button class="nav-recentes" aria-label="Apps recentes"></button>
+        </div>
+    </div>
     </main>
 
 
