@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./src/css/estilo.css">
-    <title>Sprint 2 Zeryon</title>
+    <title>Zeryon Camera</title>
 </head>
 <body>
-    <main class="spirnt2">
+    <main class="experiencia">
         <section class="hero-questionario">
             <div class="hero-copy">
                 <span class="etiqueta">Primeira abertura da camera</span>
-                <h1 id="tituloQuestionario">Seu perfil fotografico nasce de um questionario rapido</h1>
+                <h1 id="tituloQuestionario">Seu perfil fotográfico nasce de um questionário rápido</h1>
                 <p>Antes de fotografar, a pessoa escolhe clima, cor e estilo. A camera usa essas respostas para sugerir presets prontos para o momento.</p>
             </div>
 
@@ -36,7 +36,7 @@
                 </div>
                 <div class="questao">
                     <span>03</span>
-                    <h2>O que você prefere transmitir nas fotos??</h2>
+                    <h2>O que você prefere transmitir nas fotos?</h2>
                     <div class="opcoes-questionario" data-question="estilo">
                         <button class="opcao ativa" data-profile="perfil-padrao">Emoção</button>
                         <button class="opcao" data-profile="perfil-vibrante">Elegância</button>
@@ -45,11 +45,20 @@
                 </div>
                 <div class="questao">
                     <span>04</span>
-                    <h2>O que você prefere transmitir nas fotos??</h2>
+                    <h2>O que você mais valoriza ao editar uma foto?</h2>
                     <div class="opcoes-questionario" data-question="estilo">
-                        <button class="opcao ativa" data-profile="perfil-padrao">Emoção</button>
-                        <button class="opcao" data-profile="perfil-vibrante">Elegância</button>
-                        <button class="opcao" data-profile="perfil-pb">Diversão</button>
+                        <button class="opcao ativa" data-profile="perfil-padrao">Realismo</button>
+                        <button class="opcao" data-profile="perfil-vibrante">Contraste marcante</button>
+                        <button class="opcao" data-profile="perfil-pb">Tons suaves</button>
+                    </div>
+                </div>
+                <div class="questao">
+                    <span>05</span>
+                    <h2>Qual tipo de iluminação você prefere?</h2>
+                    <div class="opcoes-questionario" data-question="estilo">
+                        <button class="opcao ativa" data-profile="perfil-padrao">Luz natural</button>
+                        <button class="opcao" data-profile="perfil-vibrante">Luz dramática</button>
+                        <button class="opcao" data-profile="perfil-pb">Luz suave</button>
                     </div>
                 </div>
                 <div class="perfil-gerado">
@@ -59,7 +68,8 @@
                 </div>
             </div>
         </section>
-        <div class="celular perfil-padrao">
+
+    <div class="celular perfil-padrao">
         <div class="android-status">
             <span class="status-time">12:48</span>
             <div class="camera-frontal"></div>
@@ -158,9 +168,6 @@
         </div>
     </div>
     </main>
-
-
-
-    <script src="./src/js/script.js"></script>
+    <script src="./src/js/main.js"></script>
 </body>
 </html>
