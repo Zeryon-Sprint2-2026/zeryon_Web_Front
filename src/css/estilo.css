@@ -14,3 +14,156 @@
     --cinza-suave: rgba(255,255,255,0.12);
     --fonte: 'Inter', sans-serif;
 }
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 12% 18%, rgba(245,197,24,0.18) 0%, transparent 32%),
+        radial-gradient(ellipse at 82% 28%, rgba(41,182,246,0.24) 0%, transparent 34%),
+        linear-gradient(135deg, #13051f 0%, #090510 45%, #020206 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--fonte);
+    overflow-x: hidden;
+    color: var(--branco);
+    min-height: 220vh;
+}
+
+.experiencia {
+    width: min(1180px, calc(100vw - 32px));
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: minmax(320px, 1fr) 380px;
+    align-items: center;
+    gap: 56px;
+    padding: 34px 0;
+}
+
+.hero-questionario {
+    display: grid;
+    gap: 26px;
+}
+
+.hero-copy {
+    display: grid;
+    gap: 16px;
+}
+
+.etiqueta {
+    width: fit-content;
+    color: #101010;
+    background: var(--amarelo);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.hero-copy h1 {
+    max-width: 680px;
+    font-size: clamp(34px, 5vw, 64px);
+    line-height: 0.98;
+    font-weight: 600;
+}
+
+.hero-copy p {
+    max-width: 560px;
+    color: rgba(255,255,255,0.72);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.questionario-card {
+    width: min(620px, 100%);
+    display: grid;
+    gap: 18px;
+    padding: 22px;
+    background: rgba(10,10,10,0.72);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 8px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.36);
+    backdrop-filter: blur(14px);
+}
+
+.questao {
+    display: grid;
+    gap: 12px;
+}
+
+.questao > span,
+.perfil-gerado > span {
+    color: var(--amarelo);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.questao h2 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.opcoes-questionario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.opcao,
+.btn-aplicar {
+    font-family: var(--fonte);
+    cursor: pointer;
+    transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.opcao {
+    min-height: 38px;
+    padding: 0 14px;
+    color: rgba(255,255,255,0.76);
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 999px;
+}
+
+.opcao:hover,
+.opcao.ativa {
+    color: var(--branco);
+    border-color: rgba(245,197,24,0.9);
+    background: rgba(245,197,24,0.16);
+}
+
+.perfil-gerado {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px 14px;
+    align-items: center;
+    padding-top: 4px;
+}
+
+.perfil-gerado strong {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.btn-aplicar {
+    grid-row: span 2;
+    min-height: 42px;
+    padding: 0 16px;
+    color: #0b0b0b;
+    background: var(--amarelo);
+    border: 0;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.btn-aplicar:hover {
+    transform: translateY(-1px);
+}
