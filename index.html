@@ -7,7 +7,59 @@
     <title>Sprint 2 Zeryon</title>
 </head>
 <body>
-    
+    <main class="spirnt2">
+        <section class="hero-questionario">
+            <div class="hero-copy">
+                <span class="etiqueta">Primeira abertura da camera</span>
+                <h1 id="tituloQuestionario">Seu perfil fotografico nasce de um questionario rapido</h1>
+                <p>Antes de fotografar, a pessoa escolhe clima, cor e estilo. A camera usa essas respostas para sugerir presets prontos para o momento.</p>
+            </div>
+
+            <div class="questionario-card">
+                <div class="questao">
+                    <span>01</span>
+                    <h2>Que tipo de foto voce mais faz?</h2>
+                    <div class="opcoes-questionario" data-question="tipo">
+                        <button class="opcao ativa" data-profile="perfil-padrao">Paisagens</button>
+                        <button class="opcao" data-profile="perfil-vibrante">Viagens</button>
+                        <button class="opcao" data-profile="perfil-natural">Pessoas</button>
+                    </div>
+                </div>
+                <div class="questao">
+                    <span>02</span>
+                    <h2>Qual resultado combina mais com voce?</h2>
+                    <div class="opcoes-questionario" data-question="estilo">
+                        <button class="opcao ativa" data-profile="perfil-padrao">Equilibrado</button>
+                        <button class="opcao" data-profile="perfil-vibrante">Cores fortes</button>
+                        <button class="opcao" data-profile="perfil-pb">Preto e branco</button>
+                    </div>
+                </div>
+                <div class="questao">
+                    <span>03</span>
+                    <h2>O que você prefere transmitir nas fotos??</h2>
+                    <div class="opcoes-questionario" data-question="estilo">
+                        <button class="opcao ativa" data-profile="perfil-padrao">Emoção</button>
+                        <button class="opcao" data-profile="perfil-vibrante">Elegância</button>
+                        <button class="opcao" data-profile="perfil-pb">Diversão</button>
+                    </div>
+                </div>
+                <div class="questao">
+                    <span>04</span>
+                    <h2>O que você prefere transmitir nas fotos??</h2>
+                    <div class="opcoes-questionario" data-question="estilo">
+                        <button class="opcao ativa" data-profile="perfil-padrao">Emoção</button>
+                        <button class="opcao" data-profile="perfil-vibrante">Elegância</button>
+                        <button class="opcao" data-profile="perfil-pb">Diversão</button>
+                    </div>
+                </div>
+                <div class="perfil-gerado">
+                    <span>Preset sugerido</span>
+                    <strong id="perfilSugerido">Padrao</strong>
+                    <button class="btn-aplicar" id="btnAplicarPerfil">Aplicar na camera</button>
+                </div>
+            </div>
+        </section>
+    </main>
 
 
 
